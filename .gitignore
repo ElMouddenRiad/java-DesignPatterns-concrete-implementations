@@ -1,0 +1,7 @@
+# Generated logs and crash dumps
+*.log
+hs_err_pid*
+replay_pid*
+
+# Eclipse workspace metadata (local only)
+.metadata/
